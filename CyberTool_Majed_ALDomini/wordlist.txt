@@ -1,0 +1,10 @@
+ admin
+ login
+ uploads
+ images
+ robots.txt
+ index.php
+ secret
+ backup
+ .git
+ .env
